@@ -4,8 +4,6 @@ A minimal, editorial hospitality website concept designed for **Tee's Café**, a
 
 > **Note:** This is a fictional brand and UI/UX design study created for portfolio demonstration purposes.
 
-![Tee's Café Website Preview](./assets/preview.png)
-
 ## Live Demo
 🔗 **[View Live Site on Vercel](https://tees-cafe.vercel.app)**
 
