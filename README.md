@@ -4,8 +4,10 @@ A minimal, editorial hospitality website concept designed for **Tee's Café**, a
 
 > **Note:** This is a fictional brand and UI/UX design study created for portfolio demonstration purposes.
 
+![Tee's Café Website Preview](./assets/preview.png)
+
 ## Live Demo
-🔗 **[View Live Site on Vercel](#)** *(Replace `#` with your `.vercel.app` link after deploying)*
+🔗 **[View Live Site on Vercel](https://tees-cafe.vercel.app)**
 
 ## Design Direction & Features
 - **Editorial Aesthetics:** Inspired by luxury hospitality houses—prioritizing generous whitespace, warm earthy tones (`#21130D` espresso, `#9E6338` caramel, `#FCF9F4` ivory), and restrained typography (`Instrument Serif` & `Plus Jakarta Sans`).
@@ -16,6 +18,3 @@ A minimal, editorial hospitality website concept designed for **Tee's Café**, a
 - Semantic HTML5
 - Modern CSS3 (Custom Properties, CSS Grid/Flexbox, `backdrop-filter`, Scroll Snap)
 - Vanilla JavaScript (ES6+)
-
-## Author
-Designed & developed for portfolio showcase.
